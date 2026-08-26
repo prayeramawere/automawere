@@ -114,7 +114,7 @@ export default function Home() {
             </p>
           </div>
         </div>
-        <div className="w-full px-10 py-8 mt-5 text-white">
+        <div className="w-full px-10 py-8 mt-5 text-white flex flex-wrap md:justify-between ">
           <div id="contact">
             <h1 className="text-2xl">Build with us</h1>
             <h2 className="font-mono mt-5">Isaac Chenjerai</h2>
@@ -129,6 +129,23 @@ export default function Home() {
                 <LocationEditIcon /> Kwekwe, Zimbabwe
               </span>
             </p>
+          </div>
+          <div>
+            <h1 className="text-xl font-mono">Quick Links</h1>
+            <ul className="mt-5 text-sm text-gray-700">
+              <li>
+                <Link href={"/"}>Home</Link>
+              </li>
+              <li>
+                <Link href={"/about"}>About</Link>
+              </li>
+              <li>
+                <Link href={"#projects"}>Projects</Link>
+              </li>
+              <li>
+                <Link href={"#contact"}>Contact</Link>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
