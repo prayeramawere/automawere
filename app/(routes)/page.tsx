@@ -63,6 +63,9 @@ export default function Home() {
         </div>
       </div>
       <div className="w-full bg-black flex justify-center items-center flex-wrap bg-amber-950">
+        <h1 className="text-sm font-bold uppercase text-white mb-6 bg-blue-500/30 rounded-full px-6 py-4 mt-10 ml-6">
+          Projects
+        </h1>
         <div
           id="projects"
           className="md:w-[90%] flex flex-wrap justify-center items-center w-full gap-10 py-6 "
@@ -78,8 +81,8 @@ export default function Home() {
         </div>
         <div className="w-full justify-center items-center flex flex-wrap  gap-8 py-4 bg-blue-500/20">
           <div className="w-[350px] h-[250px] flex flex-wrap items-center rounded-lg bg-white px-8 py-6">
-            <h1 className="text-gray-900 font-semibold uppercase flex gap-2">
-              <span>
+            <h1 className="text-gray-900 bg-blue-500/20 justify-center items-center rounded-full px-6 py-2 font-semibold uppercase flex gap-2">
+              <span className="flex justify-center items-center w-[50px] h-[50px] rounded-full text-blue-500 bg-black">
                 <Shield />
               </span>{" "}
               Safety
@@ -90,8 +93,8 @@ export default function Home() {
             </p>
           </div>
           <div className="w-[350px] h-[250px] flex flex-wrap items-center rounded-lg bg-white px-8 py-6">
-            <h1 className="text-gray-900 font-semibold uppercase flex gap-2">
-              <span>
+            <h1 className="text-gray-900 bg-blue-500/20 justify-center items-center rounded-full px-6 py-2 font-semibold uppercase flex gap-2">
+              <span className="flex justify-center items-center w-[50px] h-[50px] rounded-full  text-blue-500 bg-black">
                 <Award />
               </span>{" "}
               Quality
@@ -102,8 +105,8 @@ export default function Home() {
             </p>
           </div>
           <div className="w-[350px] h-[250px] flex flex-wrap items-center rounded-lg bg-white px-8 py-6">
-            <h1 className="text-gray-900 flex gap-2 font-semibold uppercase ">
-              <span>
+            <h1 className="text-gray-900 bg-blue-500/20 justify-center items-center rounded-full px-6 py-2 flex gap-2 font-semibold uppercase ">
+              <span className="flex justify-center items-center w-[50px] h-[50px] rounded-full  text-blue-500 bg-black">
                 <Wind />
               </span>{" "}
               Sustainability
@@ -115,7 +118,7 @@ export default function Home() {
           </div>
         </div>
         <div className="w-full px-10 py-8 mt-5 text-white flex flex-wrap md:justify-between ">
-          <div id="contact">
+          <div id="contact" className="w-full md:w-[50%]">
             <h1 className="text-2xl">Build with us</h1>
             <h2 className="font-mono mt-5">Isaac Chenjerai</h2>
             <p className="text-sm text-gray-700">
@@ -130,8 +133,8 @@ export default function Home() {
               </span>
             </p>
           </div>
-          <div>
-            <h1 className="text-xl font-mono">Quick Links</h1>
+          <div className="w-full md:w-[50%]">
+            <h1 className="text-xl font-mono mt-5 md:mt-0">Quick Links</h1>
             <ul className="mt-5 text-sm text-gray-700">
               <li>
                 <Link href={"/"}>Home</Link>

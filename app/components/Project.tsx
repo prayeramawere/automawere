@@ -7,7 +7,7 @@ export type ProjectProps = {
 const Project = ({ imageUrl }: ProjectProps) => {
   return (
     <div
-      className="bg-green-gray-300 bg-center bg-cover rounded-md w-[350px] h-[270px]"
+      className="bg-green-gray-300 bg-center bg-cover rounded-md7 w-[350px] h-[270px]"
       style={{ backgroundImage: `url(${imageUrl})` }}
     ></div>
   );
