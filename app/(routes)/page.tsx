@@ -41,7 +41,7 @@ export default function Home() {
           className="hero bg-cover bg-center w-full h-[90vh]"
           style={{ backgroundImage: "url(/h2.jpg)" }}
         ></div>{" "}
-        <div className="px-6 md:px-25 py-5 md:py-12 w-[70%]  top-30 absolute ">
+        <div className="px-6 md:px-25 py-5 md:py-12 md:w-[70%] w-full md:top-30 top-40 absolute ">
           <h1 className="font-mono text-3xl font-bold text-white opacity-100">
             Construction Company
           </h1>{" "}
